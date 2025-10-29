@@ -1,0 +1,29 @@
+STUDENT
+Ivan Petrenko
+20
+KNU
+Physics
+3
+---
+STUDENT
+Maria Sidorenko
+21
+KNUKiM
+Theater
+4
+ACTOR
+Studio Theater
+3
+Drama
+---
+STUDENT
+Oleksiy Kovalenko
+22
+KPI
+FIOT
+2
+KVNPARTICIPANT
+Megamozgy
+Captain
+5
+Intellectual
